@@ -55,6 +55,10 @@ print(marks*2)
 print(marks-10)
 print(marks/5)
 
+#Axis operations
+print(marks.mean(axis=0)) #subject wise average
+print(marks.mean(axis=1))
+
 
 
 
