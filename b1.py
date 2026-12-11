@@ -29,3 +29,9 @@ marks=np.array([
     [56,58,71,63]
 ])
 
+#understand array properties
+print(marks.ndim)
+print(marks.shape)
+print(marks.size)
+print(marks.dtype)
+
