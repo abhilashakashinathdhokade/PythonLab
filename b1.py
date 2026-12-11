@@ -41,3 +41,28 @@ print(np.ones((2,5)))
 print(np.arange(1,16))
 print(np.linspace(0,100,5))
 
+#indexing and slicing
+print(marks[0]) #marks of first student
+print(marks[:,0]) #marks of first subject
+print(marks[1,2]) #marks of second student,third subject
+print(marks[0:2,:]) #marks of two students
+
+
+#mathematical operations an array
+print(marks)
+print(marks+5)
+print(marks*2)
+print(marks-10)
+print(marks/5)
+
+#Axis operations
+print(marks.mean(axis=0)) #subject wise average
+print(marks.mean(axis=1))
+
+#Aggreggation functions
+print(marks.sum())
+print(marks.mean())
+print(marks.sum())
+print(marks.max())
+
+
