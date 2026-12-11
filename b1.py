@@ -35,3 +35,9 @@ print(marks.shape)
 print(marks.size)
 print(marks.dtype)
 
+#array creation function
+print(np.zeros((3,3)))
+print(np.ones((2,5)))
+print(np.arange(1,16))
+print(np.linspace(0,100,5))
+
