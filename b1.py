@@ -59,6 +59,10 @@ print(marks/5)
 print(marks.mean(axis=0)) #subject wise average
 print(marks.mean(axis=1))
 
-
+#Aggreggation functions
+print(marks.sum())
+print(marks.mean())
+print(marks.sum())
+print(marks.max())
 
 
