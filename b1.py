@@ -21,3 +21,11 @@ marks=np.array([78,85])
 print(marks)
 
 
+#create two dimensional array
+marks=np.array([
+    [78,85,94,82],
+    [89,45,96,79],
+    [63,65,68,69],
+    [56,58,71,63]
+])
+
