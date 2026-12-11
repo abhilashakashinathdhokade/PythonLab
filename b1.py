@@ -1,0 +1,23 @@
+#python Lecture 1
+
+# marks=[78,85,53,95]
+# total=0
+# for m in marks:
+#     total=total+m
+# average=total/len(marks)
+# print("Average:",average)    
+
+
+import numpy as np
+marks=np.array([78,85,53,95])
+average=marks.mean()
+print("Average:",average)
+
+
+
+marks=np.array([90])
+print(marks)
+marks=np.array([78,85])
+print(marks)
+
+
